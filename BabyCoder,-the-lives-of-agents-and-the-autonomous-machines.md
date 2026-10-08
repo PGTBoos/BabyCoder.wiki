@@ -1,5 +1,3 @@
-# From control to autonomy
-
 Notes on BabyCoder, agent Lisa, and what I learned building both.
 
 ## The machine that goes ping
